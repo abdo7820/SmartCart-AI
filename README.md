@@ -272,3 +272,8 @@ React + Vite, with pages divided into three levels:
 3. تجربة `docker compose build` وتشغيل اختبارات Postgres.
 4. تجهيز ملفات النشر على Azure.
 5. إضافة نوتبوكات Kaggle للـ repo.
+
+## Team & Contributors
+* **Mina Maged** — [GitHub](https://github.com/mina910) | [LinkedIn](https://www.linkedin.com/in/mina-maged-259063391/)
+  * **Role:** Contributed to Exploratory Data Analysis (EDA) and building machine learning models.
+
